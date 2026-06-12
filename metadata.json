@@ -1,0 +1,6 @@
+{
+  "name": "Assistant Camera",
+  "description": "An intelligent local camera app featuring real-time hands-free voice commands, assistant guidance, and camera parameter controls.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
